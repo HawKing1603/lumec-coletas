@@ -1,0 +1,5 @@
+LuMec Coletas v1.1 — LMC-004
+Publicação: crie um repositório GitHub público vazio, envie os cinco arquivos index.html, manifest.webmanifest, sw.js e os dois PNG para a raiz. Em Settings > Pages, selecione Deploy from a branch, main, / (root). Abra o endereço HTTPS fornecido no Chrome Android. Menu > Instalar aplicativo ou Adicionar à tela inicial. Aguarde a indicação de recursos offline preparados.
+Migração: exporte o JSON na versão antiga e restaure na nova. O endereço novo tem armazenamento separado. Não envie backups ao GitHub.
+Teste com dados fictícios: cadastros, coleta com 4 fotos (câmera e galeria), PDF interno 4 fotos, PDF cliente 2 fotos, WhatsApp (anexação manual), fechar/reabrir, modo avião, backup/restauração.
+Limites: sem login seguro, sincronização ou criptografia própria. Fotos comprimidas até 1600 px, 12 por coleta. PDFs via impressão do navegador; disponibilidade depende do Android. Use uma aba por vez. Backups contêm dados pessoais. A persistência pode ser recusada pelo navegador. Não houve alteração no Supabase.
